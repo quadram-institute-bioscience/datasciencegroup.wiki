@@ -43,3 +43,26 @@ The raw reads have been profiled using different tools and databases:
 * [KMCP](https://github.com/shenwei356/kmcp) (gtdb db)
 * [SingleM](https://github.com/wwood/singlem) (default db)
 * [MetaPhlAn 4](https://github.com/biobakery/MetaPhlAn) (default db)
+
+
+### Notes
+
+```bash
+# SingleM (HPC), example:
+singlem pipe -1 reads/SRX5707377_R1.fastq.gz -2 reads/SRX5707377_R2.fastq.gz \
+  -p singlem/SRX5707377.tsv \
+  --taxonomic-profile-krona singlem/SRX5707377.html  \
+  --otu-table singlem/SRX5707377.otu \
+  --threads 32
+
+# Kraken2 example:
+kraken2 reads/SRX5707377_R1.fastq.gz reads/SRX5707377_R2.fastq.gz \
+  --db /qib/platforms/Informatics/transfer/outgoing/databases/kraken2/benlangmead/${DB} \
+  --threads 16 --memory-mapping --paired 
+
+# Metaphlan (locally)
+for i in reads/*_R1*gz; 
+  do echo $i; 
+  metaphlan --input_type fastq --nproc 64 $i profiles/metaphlan/$(basename $i).tsv; 
+done
+```
