@@ -6,9 +6,10 @@
 
 Samples were downloaded from a public dataset released with [a paper](https://www.microbiologyresearch.org/content/journal/mgen/10.1099/mgen.0.000293) 
 (Loss of microbial diversity and pathogen domination of the gut microbiota in critically ill patients)
-from Mark Pallen's group about comprehensive analysis of faecal metagenome samples from healthy individuals and patients with *Clostridium difficile* infection (CDI).
+from Mark Pallen's group about comprehensive analysis of faecal metagenome samples from 
+healthy individuals and patients with *Clostridium difficile* infection (CDI).
 
-The authors found that CDI patients had significant alterations in their fecal microbiome composition,
+The authors found that CDI patients had significant alterations in their faecal microbiome composition,
 including a depletion of beneficial bacteria and an increase in potentially pathogenic species.
 The study also identified specific microbial signatures associated with CDI severity.
 
@@ -26,9 +27,14 @@ The study also identified specific microbial signatures associated with CDI seve
 
 :warning: you don't need to download the *raw* reads: they have been downloaded and analysed 
 
-If you find an interesting dataset from a paper, it will usually be deposited to the [Sequence Read Archive](https://www.ncbi.nlm.nih.gov/sra) (SRA) at the National Center for Biotechnology Information (NCBI) or the [European Nucleotide Archive](https://www.ebi.ac.uk/ena) (ENA) at the European Bioinformatics Institute (EBI).
+If you find an interesting dataset from a paper, it will usually be deposited to the 
+[Sequence Read Archive](https://www.ncbi.nlm.nih.gov/sra) (SRA) at the 
+National Center for Biotechnology Information (NCBI) or the 
+[European Nucleotide Archive](https://www.ebi.ac.uk/ena) (ENA) at the 
+European Bioinformatics Institute (EBI).
 
-In both cases you will be able to determine a list of accession numbers and using command line tools like:
+In both cases, you will be able to determine a list of accession numbers using command line tools like:
+
 * `fastq-dump` from the [SRA Toolkit](https://trace.ncbi.nlm.nih.gov/Traces/sra/sra.cgi?view=software)
 * or a more complex pipeline like `nf-core/fetchngs` (see [docs](https://nf-co.re/fetchngs/))
 
@@ -52,13 +58,13 @@ Some simple examples:
 
 1) Comparing the two databases used with Kraken (using a single sample)
 2) Compare Kraken with another tool (using a single sample)
-3) Merge multiple samples in a single dataframe
+3) Merge multiple samples in a single data frame
 
-:bulb: You can use R or Python, but if you are not familiar, you can still use user friendly tools such as [Pavian](https://fbreitwieser.shinyapps.io/pavian/) which can import multiple Kraken reports.
+:bulb: You can use R or Python, but if you are unfamiliar, you can still use user-friendly tools such as [Pavian](https://fbreitwieser.shinyapps.io/pavian/), which can import multiple Kraken reports.
 
 ## Where are the files?
 
-Contact Andrea Telatin
+Contact Andrea Telatin via e-mail, Teams, or Discord :)
 
 
 
