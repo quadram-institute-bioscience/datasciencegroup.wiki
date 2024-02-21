@@ -43,6 +43,26 @@ The raw reads have been profiled using different tools and databases:
 * [SingleM](https://github.com/wwood/singlem) (default db)
 * [MetaPhlAn 4](https://github.com/biobakery/MetaPhlAn) (default db)
 
+## What to do?
+
+Using these files, you can try to perform some typical analyses,
+either numerical (e.g. rarefaction, normalization...) or visualizations.
+
+Some simple examples:
+
+1) Comparing the two databases used with Kraken (using a single sample)
+2) Compare Kraken with another tool (using a single sample)
+3) Merge multiple samples in a single dataframe
+
+:bulb: You can use R or Python, but if you are not familiar, you can still use user friendly tools such as [Pavian](https://fbreitwieser.shinyapps.io/pavian/) which can import multiple Kraken reports.
+
+## Where are the files?
+
+Contact Andrea Telatin
+
+
+
+---
 
 ### Notes
 
