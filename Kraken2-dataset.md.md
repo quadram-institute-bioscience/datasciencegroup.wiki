@@ -38,7 +38,6 @@ The raw reads have been profiled using different tools and databases:
 
 * [Kraken2](https://github.com/DerrickWood/kraken2/wiki), using these databases
   * [k2_nt_20230502](https://benlangmead.github.io/aws-indexes/k2)
-  * [k2_pluspfp_20230605](https://benlangmead.github.io/aws-indexes/k2)
   * [k2_standard_20230314](https://benlangmead.github.io/aws-indexes/k2)
 * [KMCP](https://github.com/shenwei356/kmcp) (gtdb db)
 * [SingleM](https://github.com/wwood/singlem) (default db)
