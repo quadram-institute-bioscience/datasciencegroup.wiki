@@ -64,9 +64,13 @@ Some simple examples:
 
 ## Where are the files?
 
-Contact Andrea Telatin via e-mail, Teams, or Discord :)
+The files are in the [outgoing](https://quadram-institute.atlassian.net/servicedesk/customer/portal/3/article/4424198) location: 
 
+```text
+/qib/platforms/Informatics/transfer/outgoing/datascience-icu-profiles/
+```
 
+And also publicly available on ZENODO: https://zenodo.org/records/10684408
 
 ---
 
