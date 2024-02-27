@@ -72,6 +72,17 @@ The files are in the [outgoing](https://quadram-institute.atlassian.net/serviced
 
 And also publicly available on ZENODO: https://zenodo.org/records/10684408
 
+
+the structure of the directory is:
+
+```text
+├── kmcp                         Files in CAMI format (.cami.profile) and raw KMCP profiles (.tsv)
+├── kraken2                      Individual Kraken reports and combined table (raw and polished)
+│   ├── k2_nt_20230502
+│   └── k2_standard_20230314
+├── metaphlan                    Metaphlan4 profiles and combined table
+├── singlem                      HTML profiles, OTUs (marker genes) and profiles (.tsv)
+```
 ---
 
 ### Notes
