@@ -7,3 +7,8 @@
   * :package: [Kraken Dataset](Kraken2-dataset.md): Files to explore for our *February 2024* meeting
 
 * [7 March 2024](Machine_learning_tutorial.md): *Special Event* Machine Learning with Giovanni Biroo
+
+## Online resources
+* [Statistics](Resources-Statistics.md)
+* [R tutorials](Resources-R.md)
+* [Python and data science](Resources-Python.md)
