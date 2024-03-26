@@ -6,7 +6,8 @@
 * [27 February 2024](2024-02-27.md): Whole Metagenome Profiling
   * :package: [Kraken Dataset](Kraken2-dataset.md): Files to explore for our *February 2024* meeting
 
-* [7 March 2024](Machine_learning_tutorial.md): *Special Event* Machine Learning with Giovanni Biroo
+* [7 March 2024](Machine_learning_tutorial.md): *Special Event* Machine Learning with Giovanni Birolo
+* [26 March 2024](https://github.com/quadram-institute-bioscience/datasciencegroup/blob/main/5_benchdamic/README.md): *Special Event* Benchdamic with the developer, Matteo Calgaro
 
 ## Online resources
 * [Statistics](Resources-Statistics.md)
