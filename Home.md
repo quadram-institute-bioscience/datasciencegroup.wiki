@@ -10,6 +10,7 @@
 * [26 March 2024](https://github.com/quadram-institute-bioscience/datasciencegroup/blob/main/5_benchdamic/README.md): *Special Event* Benchdamic with the developer, Matteo Calgaro
 * [21 May 2024](https://corebio.info/workshops-2024/large-scale) *Special Event* Large Scale Analysis of Microbial genomes with OMA team and Martin Steinegger (host: Leo)
 * [25 June 2024](https://github.com/quadram-institute-bioscience/biobackery-2024) *Special Event* Profiling Metagenomes with MetaPhlAn and HuMANN (with Core Bioinformatics and Dr Dipali Singh)
+* [23 July 2024](): Community gathering
 
 ## Online resources
 * [Statistics](Resources-Statistics.md)
