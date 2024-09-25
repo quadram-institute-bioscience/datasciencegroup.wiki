@@ -11,6 +11,7 @@
 * [21 May 2024](https://corebio.info/workshops-2024/large-scale) *Special Event* Large Scale Analysis of Microbial genomes with OMA team and Martin Steinegger (host: Leo)
 * [25 June 2024](https://github.com/quadram-institute-bioscience/biobackery-2024) *Special Event* Profiling Metagenomes with MetaPhlAn and HuMANN (with Core Bioinformatics and Dr Dipali Singh)
 * [23 July 2024](): Community gathering
+* [24 September 2024](anova.md): George Savva on subgroups comparisons
 
 ## Online resources
 * [Statistics](Resources-Statistics.md)
