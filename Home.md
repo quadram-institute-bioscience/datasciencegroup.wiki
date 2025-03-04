@@ -4,7 +4,7 @@
 
 Date         | Speaker       | Title
 -------------|---------------|---------------
-2025-01-30   | Alise Ponsero | [Compositional Analisys of microbiome data](https://github.com/quadram-institute-bioscience/datasciencegroup/tree/main/8_CoDa)
+2025-01-30   | Alise Ponsero | [Compositional Analysis of microbiome data](https://github.com/quadram-institute-bioscience/datasciencegroup/tree/main/8_CoDa)
 2025-02-25   | Sumeet Tiwari | [ARG Detection](https://github.com/quadram-institute-bioscience/datasciencegroup/tree/main/9_AMR-benchmarking)
 2025-03-25   | George Savva  | Tbc
 2025-04-29   | ...           | ...
