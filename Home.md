@@ -8,7 +8,7 @@ Date         | Speaker       | Title
 2025-02-25   | Sumeet Tiwari | [ARG Detection](https://github.com/quadram-institute-bioscience/datasciencegroup/tree/main/9_AMR-benchmarking)
 2025-03-25   | Core Binfies  | Local LLMs with ollama (AT); Running jobs using GPUs on the HPC (SH)
 2025-04-29   | George Savva           | QIB statistical literacy needs, assessments & current capability
-2025-05-27   | Judit Talas           | Epigenetics for dummies
+2025-05-20   | Judit Talas           | Epigenetics for dummies
 2025-06-24   |  Alise Ponsero           | FAIR Data for QIB 
 2025-07-29   |  Core Binfies           | FAIR Data
 2025-08-26   |  ...           | ...
