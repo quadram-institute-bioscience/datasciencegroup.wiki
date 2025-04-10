@@ -1,5 +1,9 @@
 # Datascience Group at QIB Meetings
 
+> These meetings are open to researchers at [NRP](https://www.norwichresearchpark.com/).
+> To join, please contact [core bioinformatics](https://quadram-institute.atlassian.net/servicedesk/customer/portals)
+> at QIB, and you will be added to the Data Science mailing list.
+
 ## 2025 Meetings
 
 Date         | Speaker       | Title
