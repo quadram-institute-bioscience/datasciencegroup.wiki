@@ -15,9 +15,9 @@ Date         | Speaker       | Title
 2025-05-20   | Judit Talas           | Introduction to Epigenetics
 2025-06-24   |  Alise Ponsero           | [FAIR Data](2025-FAIR.md) (for FMH and other QIB researchers)
 2025-07-29   |  Core Binfies           | [FAIR Data](2025-FAIR.md) (for MFS and other QIB researchers)
-2025-08-26   |  ...           | ...
-2025-09-30   |  Andrea Telatin | Local language models, small and large
-2025-10-28   |  ...           | ...
+2025-08-26   |  CANCELLED          | SUMMER BREAK
+2025-09-30   |  Sarah Bastkowski | Quatradis analysis
+2025-10-28   |  Core Binfies           | How to design your data management plan?
 2025-11-25   |  ...           | ...
 December break |           |
 ## Past meetings
