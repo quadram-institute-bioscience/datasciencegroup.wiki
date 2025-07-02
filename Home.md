@@ -15,7 +15,7 @@ Date         | Speaker       | Title
 2025-05-20   | Judit Talas           | [Introduction to Epigenetics](https://github.com/quadram-institute-bioscience/datasciencegroup/tree/main/10_DNA_methylation)
 2025-06-24   |  Alise Ponsero           | [FAIR Data](2025-FAIR.md)
 2025-07-29   |  BioFAIR           | [FAIR Data](2025-FAIR.md)
-2025-08-26   |  CANCELLED          | SUMMER BREAK
+2025-08-26   |  SUMMER BREAK          | 
 2025-09-30   |  Sarah Bastkowski | Quatradis analysis
 2025-10-28   |  Core Binfies           | How to design your data management plan?
 2025-11-25   |  ...           | ...
