@@ -18,7 +18,7 @@ Date         | Speaker       | Title
 2025-08-26   |  SUMMER BREAK          | 
 2025-09-30   |  Sarah Bastkowski | TraDIS Data with QuaTraDIS
 2025-10-28   |  Core Binfies           | How to design your data management plan?
-2025-11-25   |  ...           | ...
+2025-11-25   |  FREE SESSION           | No specific topic
 December break |           |
 ## Past meetings
 
