@@ -7,8 +7,8 @@ Date         | Speaker       | Title
 2025-03-25   | Core Binfies  | Local LLMs with ollama (AT); Running jobs using GPUs on the HPC (SH)
 2025-04-29   | George Savva           | QIB statistical literacy needs, assessments & current capability
 2025-05-20   | Judit Talas           | [Introduction to Epigenetics](https://github.com/quadram-institute-bioscience/datasciencegroup/tree/main/10_DNA_methylation)
-2025-06-24   |  Alise Ponsero           | [FAIR Data](2025-FAIR.md)
-2025-07-29   |  BioFAIR           | [FAIR Data](2025-FAIR.md)
+2025-06-24   |  Alise Ponsero           | [FAIR Data](2025-FAIR)
+2025-07-29   |  BioFAIR           | [FAIR Data](2025-FAIR)
 2025-08-26   |  SUMMER BREAK          | 
 2025-09-30   |  Sarah Bastkowski | [TraDIS Data with QuaTraDIS](https://github.com/quadram-institute-bioscience/datasciencegroup/tree/main/12_TraDIS_Analysis#readme)
 2025-10-28   |  Core Binfies           | How to design your data management plan?
