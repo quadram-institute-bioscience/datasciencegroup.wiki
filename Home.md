@@ -16,7 +16,7 @@ Date         | Speaker       | Location      | Title
 2026-01-27   | Sam Haynes    | UG55A         | FAIRifying Analysis Workflows
 2026-02-24   | Ryan Cook     | UG55A         |
 2026-03-31   |               | UG55A         |
-2026-04-28   |               | UG55A         |
+2026-04-28   | Anthony Duncan| UG55A         |
 2026-05-19   | Rohan Rebello | UG44A         |
 2026-06-30   | Martin Vickers| UG55A         |
 2026-07-28   |               | UG55A         |
