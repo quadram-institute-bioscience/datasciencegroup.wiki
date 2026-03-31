@@ -21,7 +21,7 @@ Date         | Speaker       | Location      | Title
 2026-06-30   | Martin Vickers| UG55A         |
 2026-07-28   | Core Bioinformatics  | UG55A         | Python LLM API Hackathon
 2026-08-25   | SUMMER BREAK  |               |
-2026-09-29   |               | UG55A         |
+2026-09-29   | Muhammad Yasir| UG55A         |
 2026-10-27   |               | UG55A         |
 2026-11-24   |               | UG55A         |
 2026-12-30   | WINTER BREAK  |               |
