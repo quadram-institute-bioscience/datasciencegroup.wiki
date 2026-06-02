@@ -18,7 +18,7 @@ Date         | Speaker       | Location      | Title
 2026-03-31   | Piero Mariotto| UG55A         | Microbial interaction inference: a look at the co-occurrence approach
 2026-04-28   | Anthony Duncan| UG55A         | What makes a believable benchmark?
 2026-05-19   | CANCELLED | UG44A         |
-2026-07-06   | Martin Vickers| UG55A         |
+2026-07-06   | Martin Vickers| UG55A         | Genome Assemblies and Annotations Are Not Static and Need Support for Tracking Their Evolution
 2026-07-28   | Core Bioinformatics  | UG55A         | Python LLM API Hackathon
 2026-08-25   | SUMMER BREAK  |               |
 2026-09-29   | Muhammad Yasir| UG55A         |
