@@ -23,9 +23,9 @@ Date         | Speaker       | Location      | Title
 2026-08-25   | SUMMER BREAK  |               |
 2026-09-29   | Muhammad Yasir| UG44A+UG44B         | The Cocktail Party Problem in Bacterial Genomics: Deconvolving TraDIS-Xpress Data
 2026-10-27   | Andrea Telatin | UG55A        | Making a personal on Github Pages 
-2026-11-10   | Harriet Parsons             | UG55C         |
 2026-11-24   | Nitish Malhotra              | UG55A         |
 2026-12-30   | WINTER BREAK  |               |
+2027-01-26   | Harriet Parsons             |         |
 
 ## Past meetings
 
